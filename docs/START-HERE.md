@@ -30,6 +30,10 @@ For each assistant, write down:
 
 A **record** is the saved home for a piece of work or a decision. **Operating rules** are an assistant's standing instructions: adapt the [standard operating-rules example](STANDARD-OPERATING-RULES.md) for each one, keeping the instructions it already has. Grant access through each tool's permission controls; written rules don't replace them.
 
+#### One example setup
+
+![One example setup. You set direction and make judgment calls. Personal handles briefs and follow-through (Muse); Projects handles priorities, decisions and follow-through (ChatGPT Dot); Delivery builds, checks and hands back work (Claude); Specialists do research and focused work (Grok Bots). One assistant can cover several roles.](../images/maestro-example-setup.png)
+
 ### 2. Connect the required tools
 
 Give each assistant its own working connection to every app the work needs.
